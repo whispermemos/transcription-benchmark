@@ -1,0 +1,10 @@
+{
+  "references": [
+    "Okay, so tomorrow I need to call Martin about the Kowalski contract and then pick up the kids at three.",
+    "Okay so tomorrow I need to call Martin about the Kovalsky contract, and then pick up the kids at 3."
+  ],
+  "candidates": {
+    "model_a": "Okay, so tomorrow I need to call Martin about the Kowalski contract and then pick up the kids at three.",
+    "model_b": "Okay, so tomorrow I need to call Martin about the contract and then pick up the kits at three."
+  }
+}
