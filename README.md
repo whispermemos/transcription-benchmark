@@ -37,7 +37,7 @@ language.
 | ElevenLabs Scribe v3 | closed, reference | verbatim |
 | Cohere Transcribe 2 (`transcribe-2.0`) | open | `transcript_mode=clean` |
 | Cohere Transcribe 1 (`cohere-transcribe-03-2026`) | open | |
-| NVIDIA Nemotron Transcribe 3.5 | open | |
+| NVIDIA Nemotron Transcribe 3.5 | open | [instruction](prompts/nemotron_instruction.md) |
 | OpenAI Whisper Large v3 | open | |
 
 **Why not word error rate?** Classic word error rate needs a perfect transcript written by a
@@ -97,6 +97,7 @@ each candidate's mistake count. It counts words in the first reference.
 | File | What it is |
 |---|---|
 | `prompts/reference_judge.md` | The judge prompt, word for word |
+| `prompts/nemotron_instruction.md` | The instruction Nemotron got, word for word |
 | `judge.py` | Runs the judge on your own segments |
 | `score.py` | Adds up `results/segments.csv` into `results/by_language.csv` |
 | `results/segments.csv` | One row per segment: language, words, errors per model |
